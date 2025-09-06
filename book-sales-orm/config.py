@@ -1,0 +1,3 @@
+login = 'POSTGRE_SQL_LOGIN'
+password = 'POSTGRE_SQL_PASSWORD'
+db = 'DATABASE_NAME'
